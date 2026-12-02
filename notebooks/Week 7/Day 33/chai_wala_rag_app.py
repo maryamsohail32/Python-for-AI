@@ -85,7 +85,7 @@ st.title("☕ Chai Wala Support Bot")
 st.caption("Answers come from the Chai Wala documents. The source file is shown in [brackets].")
 
 if "messages" not in st.session_state:
-    st.session_state.messages = [{"role": "assistant", "content": "Assalam o Alaikum! Ask me about our menu, delivery, timings or refunds."}]
+    st.session_state.messages = [{"role": "assistant", "content": "Assalam o Alaikum! Ask me about our menu, delivery, timings or refunds. You can also call us at 042-1234567."}]
 
 for m in st.session_state.messages:
     st.chat_message(m["role"]).write(m["content"])
